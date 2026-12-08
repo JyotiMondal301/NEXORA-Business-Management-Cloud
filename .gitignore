@@ -1,8 +1,93 @@
+
+# Dependencies
 node_modules/
+jspm_packages/
+bower_components/
+.pnpm-store/
+
+# Build output
 build/
 dist/
 coverage/
-.DS_Store
-*.log
+.next/
+out/
+.nuxt/
+.output/
+.svelte-kit/
+.vuepress/dist/
+
+# Environment variables
 .env*
 !.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Test coverage
+.nyc_output/
+*.lcov
+lib-cov/
+
+# Cache
+.cache/
+.parcel-cache/
+.npm/
+.vite/
+.turbo/
+.nx/cache/
+.fusebox/
+.grunt/
+.astro/
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor
+.eslintcache
+.stylelintcache
+.vscode-test/
+
+# Package archives
+*.tgz
+
+# Yarn
+.yarn-integrity
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Vite temporary files
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Other frameworks and tools
+web_modules/
+.docusaurus/
+.serverless/
+.dynamodb/
+.firebase/
+.tern-port
+.nitro/
+**/.vitepress/dist
+**/.vitepress/cache
+.vuepress/dist/
+.temp/
